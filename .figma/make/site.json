@@ -1,0 +1,10 @@
+{
+  "description": "Explore China’s culture, history, landmarks, and traditions through an engaging guide for travelers and curious learners.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
